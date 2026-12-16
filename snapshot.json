@@ -1,86 +1,86 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "headline": {
-    "silver": 43.02,
-    "silver_1w_change": -1.903999,
-    "silver_4w_change": -3.764999,
-    "gold_silver_ratio": 86.408647,
+    "silver": 42.185001,
+    "silver_1w_change": -3.281998,
+    "silver_4w_change": -5.102997,
+    "gold_silver_ratio": 87.38414,
     "stance": "neutral",
     "score": 2
   },
   "what_changed": [
     {
       "Series": "Silver ($/oz)",
-      "Latest": "43.02",
-      "1w change": "-1.90",
-      "4w change": "-3.76",
-      "Percentile": "93%",
-      "As of": "Dec 15"
+      "Latest": "42.19",
+      "1w change": "-3.28",
+      "4w change": "-5.10",
+      "Percentile": "92%",
+      "As of": "Dec 16"
     },
     {
       "Series": "Gold ($/oz)",
-      "Latest": "3,717",
-      "1w change": "-80",
-      "4w change": "-136",
+      "Latest": "3,686",
+      "1w change": "-116",
+      "4w change": "-178",
       "Percentile": "93%",
-      "As of": "Dec 15"
+      "As of": "Dec 16"
     },
     {
       "Series": "Gold/silver ratio",
-      "Latest": "86.4",
-      "1w change": "+1.9",
-      "4w change": "+4.1",
-      "Percentile": "85%",
-      "As of": "Dec 15"
+      "Latest": "87.4",
+      "1w change": "+3.8",
+      "4w change": "+5.7",
+      "Percentile": "87%",
+      "As of": "Dec 16"
     },
     {
       "Series": "Copper ($/lb)",
-      "Latest": "5.297",
-      "1w change": "-0.206",
-      "4w change": "-0.701",
+      "Latest": "5.308",
+      "1w change": "-0.270",
+      "4w change": "-0.668",
       "Percentile": "94%",
-      "As of": "Dec 15"
+      "As of": "Dec 16"
     },
     {
       "Series": "10Y real yield",
-      "Latest": "2.79%",
-      "1w change": "-0.09",
-      "4w change": "-0.13",
+      "Latest": "2.78%",
+      "1w change": "-0.03",
+      "4w change": "-0.11",
       "Percentile": "99%",
-      "As of": "Dec 15"
+      "As of": "Dec 16"
     },
     {
       "Series": "2Y Treasury",
-      "Latest": "4.74%",
-      "1w change": "-0.09",
-      "4w change": "-0.09",
-      "Percentile": "96%",
-      "As of": "Dec 15"
+      "Latest": "4.72%",
+      "1w change": "-0.06",
+      "4w change": "-0.08",
+      "Percentile": "95%",
+      "As of": "Dec 16"
     },
     {
       "Series": "10Y breakeven",
-      "Latest": "2.08%",
-      "1w change": "-0.05",
-      "4w change": "-0.12",
-      "Percentile": "40%",
-      "As of": "Dec 15"
+      "Latest": "2.07%",
+      "1w change": "-0.04",
+      "4w change": "-0.14",
+      "Percentile": "39%",
+      "As of": "Dec 16"
     },
     {
       "Series": "Broad dollar",
       "Latest": "125.2",
-      "1w change": "+0.4",
-      "4w change": "+2.3",
+      "1w change": "+0.6",
+      "4w change": "+2.6",
       "Percentile": "97%",
-      "As of": "Dec 15"
+      "As of": "Dec 16"
     },
     {
       "Series": "VIX",
-      "Latest": "25.0",
-      "1w change": "+3.2",
-      "4w change": "+2.1",
-      "Percentile": "87%",
-      "As of": "Dec 15"
+      "Latest": "24.4",
+      "1w change": "+2.6",
+      "4w change": "+1.5",
+      "Percentile": "85%",
+      "As of": "Dec 16"
     },
     {
       "Series": "Managed money net (% OI)",
@@ -93,17 +93,17 @@
     {
       "Series": "SLV ounces (M)",
       "Latest": "496.2",
-      "1w change": "-2.7",
-      "4w change": "-8.7",
-      "Percentile": "5%",
-      "As of": "Dec 15"
+      "1w change": "-1.7",
+      "4w change": "-5.2",
+      "Percentile": "8%",
+      "As of": "Dec 16"
     }
   ],
   "regime": {
     "monetary_industrial_52w": "industrial",
     "copper_share_pctile": 0.846154,
     "volatility": "stressed",
-    "p_stressed": 0.786359,
+    "p_stressed": 0.786344,
     "betas_52w": {
       "real_yield_chg": -0.054783,
       "dollar_ret": -0.050454,
@@ -144,58 +144,58 @@
     }
   ],
   "analogs": {
-    "query_date": "2026-12-15",
+    "query_date": "2026-12-16",
     "n_candidates": 994,
-    "now": "13w -32%, RSI 41, real yld +19bp/13w, USD +5.4%/13w, GSR z +0.5, MM 8% pctile",
+    "now": "13w -33%, RSI 39, real yld +16bp/13w, USD +5.3%/13w, GSR z +0.6, MM 8% pctile",
     "outcomes": {
       "1": {
         "n": 20.0,
-        "hit_rate": 0.9,
-        "mean": 0.02956,
+        "hit_rate": 0.85,
+        "mean": 0.019819,
         "median": 0.013726,
-        "q25": 0.004679,
-        "q75": 0.048101,
+        "q25": 0.003856,
+        "q75": 0.042799,
         "mae_median": 0.001487,
-        "mae_q25": -0.007641,
-        "mfe_median": 0.023841,
-        "mfe_q75": 0.055793,
+        "mae_q25": -0.012483,
+        "mfe_median": 0.019296,
+        "mfe_q75": 0.054269,
         "fwd_vol_median": 0.246092,
         "base_hit_rate": 0.526006,
         "base_median": 0.002326,
         "base_fwd_vol_median": 0.250698,
         "edge_median": 0.0114,
-        "edge_hit_rate": 0.373994,
-        "p_value": 0.242
+        "edge_hit_rate": 0.323994,
+        "p_value": 0.2445
       },
       "4": {
         "n": 20.0,
         "hit_rate": 0.55,
-        "mean": 0.007616,
-        "median": 0.022065,
+        "mean": 0.021773,
+        "median": 0.033013,
         "q25": -0.036111,
-        "q75": 0.078388,
-        "mae_median": -0.027307,
+        "q75": 0.083267,
+        "mae_median": -0.019709,
         "mae_q25": -0.041339,
-        "mfe_median": 0.062289,
-        "mfe_q75": 0.094063,
+        "mfe_median": 0.06922,
+        "mfe_q75": 0.119622,
         "fwd_vol_median": 0.26582,
         "base_hit_rate": 0.521654,
         "base_median": 0.004566,
         "base_fwd_vol_median": 0.273824,
-        "edge_median": 0.017499,
+        "edge_median": 0.028446,
         "edge_hit_rate": 0.028346,
-        "p_value": 0.46
+        "p_value": 0.1955
       },
       "13": {
         "n": 20.0,
         "hit_rate": 0.65,
-        "mean": 0.027648,
+        "mean": 0.023982,
         "median": 0.04424,
         "q25": -0.019766,
         "q75": 0.074787,
         "mae_median": -0.046484,
         "mae_q25": -0.085467,
-        "mfe_median": 0.121877,
+        "mfe_median": 0.132088,
         "mfe_q75": 0.159948,
         "fwd_vol_median": 0.321024,
         "base_hit_rate": 0.538232,
@@ -208,13 +208,13 @@
       "26": {
         "n": 20.0,
         "hit_rate": 0.65,
-        "mean": 0.065569,
+        "mean": 0.063577,
         "median": 0.058926,
         "q25": -0.039076,
-        "q75": 0.126996,
+        "q75": 0.118307,
         "mae_median": -0.07224,
         "mae_q25": -0.11483,
-        "mfe_median": 0.159321,
+        "mfe_median": 0.167892,
         "mfe_q75": 0.268586,
         "fwd_vol_median": 0.295524,
         "base_hit_rate": 0.557344,
@@ -227,46 +227,46 @@
     },
     "matches": [
       {
-        "date": "2012-05-25",
-        "episode": "",
-        "context": "13w -20%, RSI 42, real yld -8bp/13w, USD +4.3%/13w, GSR z -0.0, MM 2% pctile",
-        "shape_corr": 0.854364,
-        "fwd_4w": -0.060381,
-        "fwd_13w": 0.078816,
-        "fwd_26w": 0.202362
-      },
-      {
         "date": "2013-05-17",
         "episode": "April 2013 crash / taper tantrum",
         "context": "13w -28%, RSI 29, real yld +23bp/13w, USD +2.1%/13w, GSR z +1.1, MM 2% pctile",
-        "shape_corr": 0.886339,
+        "shape_corr": 0.906596,
         "fwd_4w": -0.017279,
         "fwd_13w": 0.04378,
         "fwd_26w": -0.072609
       },
       {
+        "date": "2012-05-25",
+        "episode": "",
+        "context": "13w -20%, RSI 42, real yld -8bp/13w, USD +4.3%/13w, GSR z -0.0, MM 2% pctile",
+        "shape_corr": 0.838956,
+        "fwd_4w": -0.060381,
+        "fwd_13w": 0.078816,
+        "fwd_26w": 0.202362
+      },
+      {
         "date": "2013-12-20",
         "episode": "Post-QE bear market",
         "context": "13w -16%, RSI 43, real yld +18bp/13w, USD +1.4%/13w, GSR z +1.2, MM 6% pctile",
-        "shape_corr": 0.842211,
+        "shape_corr": 0.830893,
         "fwd_4w": 0.043722,
         "fwd_13w": 0.044701,
         "fwd_26w": 0.078484
       },
       {
-        "date": "2008-09-19",
+        "date": "2008-09-05",
         "episode": "GFC deleveraging",
-        "context": "13w -28%, RSI 47, real yld +17bp/13w, USD +4.4%/13w, GSR z +3.5, MM 5% pctile",
-        "shape_corr": 0.858618,
-        "fwd_4w": -0.250704,
-        "fwd_13w": -0.129256,
-        "fwd_26w": 0.112837
+        "context": "13w -28%, RSI 25, real yld +12bp/13w, USD +4.9%/13w, GSR z +2.7, MM 14% pctile",
+        "shape_corr": 0.792469,
+        "fwd_4w": -0.079624,
+        "fwd_13w": -0.232258,
+        "fwd_26w": 0.088036
       },
       {
         "date": "2015-07-31",
         "episode": "Post-QE bear market",
         "context": "13w -12%, RSI 38, real yld +32bp/13w, USD +4.0%/13w, GSR z +1.4, MM 0% pctile",
-        "shape_corr": 0.866316,
+        "shape_corr": 0.870259,
         "fwd_4w": -0.014309,
         "fwd_13w": 0.055608,
         "fwd_26w": -0.03506
@@ -275,34 +275,34 @@
         "date": "2014-10-10",
         "episode": "Post-QE bear market",
         "context": "13w -20%, RSI 37, real yld +8bp/13w, USD +4.4%/13w, GSR z +2.2, MM 1% pctile",
-        "shape_corr": 0.921895,
+        "shape_corr": 0.917172,
         "fwd_4w": -0.090019,
         "fwd_13w": -0.050197,
         "fwd_26w": -0.051125
       },
       {
-        "date": "2013-07-19",
-        "episode": "Post-QE bear market",
-        "context": "13w -17%, RSI 42, real yld +93bp/13w, USD +1.5%/13w, GSR z +1.9, MM 6% pctile",
-        "shape_corr": 0.951716,
-        "fwd_4w": 0.198941,
-        "fwd_13w": 0.124486,
-        "fwd_26w": 0.042112
-      },
-      {
         "date": "2022-07-15",
         "episode": "2022 Fed hiking cycle",
         "context": "13w -26%, RSI 30, real yld +69bp/13w, USD +6.0%/13w, GSR z +0.9, MM 4% pctile",
-        "shape_corr": 0.756208,
+        "shape_corr": 0.745555,
         "fwd_4w": 0.114783,
         "fwd_13w": -0.028736,
         "fwd_26w": 0.306394
       },
       {
+        "date": "2013-07-19",
+        "episode": "Post-QE bear market",
+        "context": "13w -17%, RSI 42, real yld +93bp/13w, USD +1.5%/13w, GSR z +1.9, MM 6% pctile",
+        "shape_corr": 0.945638,
+        "fwd_4w": 0.198941,
+        "fwd_13w": 0.124486,
+        "fwd_26w": 0.042112
+      },
+      {
         "date": "2016-01-08",
         "episode": "2016 rebound (Fed pause, Brexit)",
         "context": "13w -13%, RSI 46, real yld +12bp/13w, USD +4.4%/13w, GSR z +1.8, MM 17% pctile",
-        "shape_corr": 0.806404,
+        "shape_corr": 0.816527,
         "fwd_4w": 0.061547,
         "fwd_13w": 0.105982,
         "fwd_26w": 0.442192
@@ -311,43 +311,43 @@
         "date": "2012-07-20",
         "episode": "",
         "context": "13w -13%, RSI 47, real yld -41bp/13w, USD +2.7%/13w, GSR z +0.3, MM 3% pctile",
-        "shape_corr": 0.759406,
+        "shape_corr": 0.769407,
         "fwd_4w": 0.026247,
         "fwd_13w": 0.17574,
         "fwd_26w": 0.169471
       },
       {
-        "date": "2011-10-21",
-        "episode": "2011 blow-off top and margin hikes",
-        "context": "13w -20%, RSI 42, real yld -45bp/13w, USD +5.2%/13w, GSR z -0.6, MM 8% pctile",
-        "shape_corr": 0.817831,
-        "fwd_4w": 0.039778,
-        "fwd_13w": 0.015205,
-        "fwd_26w": 0.015109
-      },
-      {
-        "date": "2021-08-20",
-        "episode": "",
-        "context": "13w -18%, RSI 32, real yld -21bp/13w, USD +3.3%/13w, GSR z -0.5, MM 22% pctile",
-        "shape_corr": 0.82244,
-        "fwd_4w": -0.035057,
-        "fwd_13w": 0.072495,
-        "fwd_26w": 0.038347
-      },
-      {
         "date": "2018-08-17",
         "episode": "Strong-dollar 2018 lows",
         "context": "13w -10%, RSI 32, real yld -13bp/13w, USD +2.9%/13w, GSR z +1.3, MM 1% pctile",
-        "shape_corr": 0.883171,
+        "shape_corr": 0.898012,
         "fwd_4w": -0.039272,
         "fwd_13w": -0.017652,
         "fwd_26w": 0.075739
       },
       {
+        "date": "2021-08-20",
+        "episode": "",
+        "context": "13w -18%, RSI 32, real yld -21bp/13w, USD +3.3%/13w, GSR z -0.5, MM 22% pctile",
+        "shape_corr": 0.829172,
+        "fwd_4w": -0.035057,
+        "fwd_13w": 0.072495,
+        "fwd_26w": 0.038347
+      },
+      {
+        "date": "2011-10-21",
+        "episode": "2011 blow-off top and margin hikes",
+        "context": "13w -20%, RSI 42, real yld -45bp/13w, USD +5.2%/13w, GSR z -0.6, MM 8% pctile",
+        "shape_corr": 0.812345,
+        "fwd_4w": 0.039778,
+        "fwd_13w": 0.015205,
+        "fwd_26w": 0.015109
+      },
+      {
         "date": "2012-01-13",
         "episode": "",
         "context": "13w -8%, RSI 48, real yld -37bp/13w, USD +1.8%/13w, GSR z -0.2, MM 12% pctile",
-        "shape_corr": 0.798429,
+        "shape_corr": 0.802923,
         "fwd_4w": 0.13844,
         "fwd_13w": 0.063981,
         "fwd_26w": -0.072865
@@ -356,7 +356,7 @@
         "date": "2022-09-09",
         "episode": "2022 Fed hiking cycle",
         "context": "13w -16%, RSI 47, real yld +66bp/13w, USD +4.5%/13w, GSR z +1.0, MM 1% pctile",
-        "shape_corr": 0.504611,
+        "shape_corr": 0.485527,
         "fwd_4w": 0.082217,
         "fwd_13w": 0.261389,
         "fwd_26w": 0.092025
@@ -365,46 +365,46 @@
         "date": "2014-12-05",
         "episode": "Post-QE bear market",
         "context": "13w -15%, RSI 47, real yld +28bp/13w, USD +6.1%/13w, GSR z +2.2, MM 29% pctile",
-        "shape_corr": 0.816559,
+        "shape_corr": 0.827653,
         "fwd_4w": -0.028525,
         "fwd_13w": -0.025438,
         "fwd_26w": -0.013892
       },
       {
-        "date": "2014-05-16",
+        "date": "2014-05-30",
         "episode": "Post-QE bear market",
-        "context": "13w -5%, RSI 45, real yld -25bp/13w, USD -1.1%/13w, GSR z +1.7, MM 7% pctile",
-        "shape_corr": 0.88113,
-        "fwd_4w": 0.017883,
-        "fwd_13w": 0.010263,
-        "fwd_26w": -0.154572
+        "context": "13w -12%, RSI 34, real yld -25bp/13w, USD -1.1%/13w, GSR z +1.6, MM 0% pctile",
+        "shape_corr": 0.811903,
+        "fwd_4w": 0.129952,
+        "fwd_13w": 0.03994,
+        "fwd_26w": -0.169624
       },
       {
         "date": "2013-03-22",
         "episode": "",
         "context": "13w -11%, RSI 41, real yld +10bp/13w, USD +1.7%/13w, GSR z +0.4, MM 2% pctile",
-        "shape_corr": 0.684095,
+        "shape_corr": 0.694382,
         "fwd_4w": -0.199226,
         "fwd_13w": -0.303775,
         "fwd_26w": -0.236866
       },
       {
-        "date": "2021-10-15",
-        "episode": "",
-        "context": "13w -12%, RSI 55, real yld +4bp/13w, USD +1.0%/13w, GSR z -0.6, MM 16% pctile",
-        "shape_corr": 0.76391,
-        "fwd_4w": 0.08642,
-        "fwd_13w": -0.017876,
-        "fwd_26w": 0.101252
-      },
-      {
         "date": "2023-10-06",
         "episode": "",
         "context": "13w -5%, RSI 37, real yld +69bp/13w, USD +3.0%/13w, GSR z +0.9, MM 9% pctile",
-        "shape_corr": 0.611448,
+        "shape_corr": 0.631634,
         "fwd_4w": 0.077112,
         "fwd_13w": 0.073445,
         "fwd_26w": 0.272052
+      },
+      {
+        "date": "2021-10-15",
+        "episode": "",
+        "context": "13w -12%, RSI 55, real yld +4bp/13w, USD +1.0%/13w, GSR z -0.6, MM 16% pctile",
+        "shape_corr": 0.773644,
+        "fwd_4w": 0.08642,
+        "fwd_13w": -0.017876,
+        "fwd_26w": 0.101252
       }
     ]
   },
@@ -442,13 +442,13 @@
     }
   ],
   "valuation": {
-    "read": "Near fair value (+0%, z +0.0).",
-    "fair_value": 42.828265,
-    "z": 0.046388,
-    "residual_pct": 0.004477,
-    "r2": 0.943115,
-    "gsr": 86.408647,
-    "gsr_pctile_3y": 0.602564,
+    "read": "Near fair value (-1%, z -0.1).",
+    "fair_value": 42.599085,
+    "z": -0.101438,
+    "residual_pct": -0.00972,
+    "r2": 0.943109,
+    "gsr": 87.38414,
+    "gsr_pctile_3y": 0.666667,
     "gsr_p10": 62.266142,
     "gsr_p50": 84.637013,
     "gsr_p90": 90.939178
@@ -460,11 +460,11 @@
     "released": "2026-12-11"
   },
   "curve": {
-    "front": 43.040001,
-    "next": 43.34,
-    "spread": 0.299999,
-    "implied_financing_pct": 4.300084,
-    "implied_lease_pct": -0.160084,
+    "front": 42.209999,
+    "next": 42.805,
+    "spread": 0.595001,
+    "implied_financing_pct": 8.665579,
+    "implied_lease_pct": -4.525579,
     "backwardation": false,
     "front_contract": "SIH27.CMX",
     "next_contract": "SIK27.CMX"
@@ -494,7 +494,7 @@
     {
       "lens": "valuation",
       "score": 0,
-      "reason": "+0% vs. driver fair value (z +0.0)"
+      "reason": "-1% vs. driver fair value (z -0.1)"
     },
     {
       "lens": "positioning",
@@ -504,19 +504,19 @@
     {
       "lens": "macro",
       "score": -2,
-      "reason": "real yields +19bp over 13w, dollar +5.4%"
+      "reason": "real yields +16bp over 13w, dollar +5.3%"
     },
     {
       "lens": "curve",
       "score": 0,
-      "reason": "Normal contango (implied lease -0.2%)"
+      "reason": "Normal contango (implied lease -4.5%)"
     }
   ],
   "trade_plan": {
     "stance": "neutral",
     "instrument": "No trade: wait for a clearer setup",
     "rationale": "The lenses disagree; the best pitch may be the setup to watch for.",
-    "entry": 43.02,
+    "entry": 42.185001,
     "stop": null,
     "targets": [],
     "horizon_weeks": 13,
@@ -540,36 +540,36 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS18tYnlUZ1FNU01fZ0llZWxxbXBDSWhwTG5wYVFsYlVIOGE3ZEhQRFN6dzN3QWtuanIzUHFsaDdfRHB6V3Y4Sm1xS2ZEbDhfNUxBcHFiY19jaExPOXhXOVkyb3l5Q0pnWVJnbG9xWGctODRUZ3dURV9Wd1dOWlVhOWd2ekZFTG5LRHhwVTJma2dlVkdZTnhVcVBtYk1pdU5vNy1IZVdjSllhMElTLVNBeVlLV3RfOTZ0?oc=5"
       },
       {
-        "title": "Silver Plunges 5% as Fed\u2019s Hawkish 25 Bps Hike and 21-Month High Dollar Crush Industrial Demand Outlook",
-        "source": "HDFC Sky",
-        "published": "2026-12-12 07:40",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeG16d1cxZENOd21mTnc0YzN4MjNqYXBUeGdwcTlSMVJPVVdwMm8wdWVtanRVSWN3ZkFvUGIxaFYzWUdPZzV3T2hGNzlseEpXOUFDeDh4akF2YVVCUWZUYktpS0NaMl9uOGk3U282anZCRmtUREszVm10QVkyb2dWb3pyaWpzbFhLb3dnMEthT1RZNzg5Qk83bHpxM3dlcFNCc0FHTURvRGpvWURpVXEwMllBUEx1Q2FmSVcxUzZHaG1ZYUMzSWFROGV1OHRtUQ?oc=5"
+        "title": "Gold and Silver Price Forecast: Dollar Surge Fuels Selloff After CPI",
+        "source": "FXEmpire",
+        "published": "2026-12-11 07:42",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV09ieUJpdUFHM3M0TEEzemhJdHpSZHBjMUxHVkRBa0RUX01YRFZMUWJyRmdKRjNEQ3VmZW5DNWFNbVFBdWVtWTI2WW01Um9yM3RHTnZoWVZ3YnFuYkVTUjloTGZqamx6Q05CbUJtbE50Zmo0eThaMkRCZGl1UG51ckc0X2d5SkE3TllEbzV4UmN1LXA1QzJlUUYtcUxXUGtuekd3MU1JOFJYSmdLUHlrQnNERVdFeXdhMGc?oc=5"
       },
       {
-        "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat \u2013 Kitco AM Report",
+        "title": "Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns \u2013 Kitco PM Report",
         "source": "Kitco",
-        "published": "2026-12-11 13:51",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFlJd1AwdG5rUWJWb2xONGVzLU02Wi1wZnJ5SlFJbVEzWlE5bzJwTlRlV0U5Rm5fUmFjLW45RFdocm9QWlc1eXBCY0hFTzYteTlwbHlHcjZ0X0dnQ3p1QkNrV093clpZRkVxUTk5LUxYOXJyTTEzcHYtc05ZeFlkaUs0LTI4Z3Y2aXZjaUptdlBwVFVSMmdoZTZvaGRVMG42c0JVMjFkYkRZeUNkNEdNa1ppbVZVZFFV?oc=5"
+        "published": "2026-12-15 23:13",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEw4ejhYMVNGaTJsQzNUTWR3Sm9TRjN3YnIwVzVtcjVUeDhfUE9IMjBvV2N1MmwxTGFYNW92Z3l2bXMwcV8tOW95cEppdG1JLUpXNXh2QW5MS3hIRjdFS3U4Uks5ZWtibDMwZmlpMlc5ekJub1NFNlpyZVI1bkFPXzZ0VDBmajZicE8wbDNTRTdGbzdPYVZUckttTjV1Y3VmamF5TE9aaW1pcE1kMHJqaG9B?oc=5"
       }
     ],
     "dollar": [
-      {
-        "title": "Silver Plunges 5% as Fed\u2019s Hawkish 25 Bps Hike and 21-Month High Dollar Crush Industrial Demand Outlook",
-        "source": "HDFC Sky",
-        "published": "2026-12-12 07:40",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeG16d1cxZENOd21mTnc0YzN4MjNqYXBUeGdwcTlSMVJPVVdwMm8wdWVtanRVSWN3ZkFvUGIxaFYzWUdPZzV3T2hGNzlseEpXOUFDeDh4akF2YVVCUWZUYktpS0NaMl9uOGk3U282anZCRmtUREszVm10QVkyb2dWb3pyaWpzbFhLb3dnMEthT1RZNzg5Qk83bHpxM3dlcFNCc0FHTURvRGpvWURpVXEwMllBUEx1Q2FmSVcxUzZHaG1ZYUMzSWFROGV1OHRtUQ?oc=5"
-      },
-      {
-        "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat \u2013 Kitco AM Report",
-        "source": "Kitco",
-        "published": "2026-12-11 13:51",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFlJd1AwdG5rUWJWb2xONGVzLU02Wi1wZnJ5SlFJbVEzWlE5bzJwTlRlV0U5Rm5fUmFjLW45RFdocm9QWlc1eXBCY0hFTzYteTlwbHlHcjZ0X0dnQ3p1QkNrV093clpZRkVxUTk5LUxYOXJyTTEzcHYtc05ZeFlkaUs0LTI4Z3Y2aXZjaUptdlBwVFVSMmdoZTZvaGRVMG42c0JVMjFkYkRZeUNkNEdNa1ppbVZVZFFV?oc=5"
-      },
       {
         "title": "Gold and Silver Price Forecast: Dollar Surge Fuels Selloff After CPI",
         "source": "FXEmpire",
         "published": "2026-12-11 07:42",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV09ieUJpdUFHM3M0TEEzemhJdHpSZHBjMUxHVkRBa0RUX01YRFZMUWJyRmdKRjNEQ3VmZW5DNWFNbVFBdWVtWTI2WW01Um9yM3RHTnZoWVZ3YnFuYkVTUjloTGZqamx6Q05CbUJtbE50Zmo0eThaMkRCZGl1UG51ckc0X2d5SkE3TllEbzV4UmN1LXA1QzJlUUYtcUxXUGtuekd3MU1JOFJYSmdLUHlrQnNERVdFeXdhMGc?oc=5"
+      },
+      {
+        "title": "Gold and Silver Price Forecast: Strong Dollar Keeps Sellers in Control",
+        "source": "FXEmpire",
+        "published": "2026-12-16 04:48",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMDQwU0luR2ZsMFRMVWozeWNNWmEzY1VNOTdleUhrT0ZsbEl2VU1hU2FiU2NYT3NDWXI3d3l0S2lqalpRN1hUekwwN0oyOGh1VmJRVS1HdVNpMXJ0Q0FFNzRiSjl3YjNURGJrZlZnRzJkSVdFd19fRkJNWi0xbGZpQ3JmaDY1Tk5vV01QclBCSlhwcEVSN3l1bGV6MGE0SEczOGZXdm1GdlV4VUxfa0xhYzdELS1GZnB2Y01HQg?oc=5"
+      },
+      {
+        "title": "Gold (XAUUSD), Silver, Platinum Forecasts \u2013 Gold Rebounds As Dollar Retreats From Yearly Highs",
+        "source": "FXEmpire",
+        "published": "2026-12-16 02:00",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQekVHel9FZnU3Y3JMUndvSDBMbFg1VUQwdDVrSEhFaWRLWXUxcjMyamRlTE15R3RHTVpIb1FyT2FjclAtbGZOa0stNGxCNWFxbmZZdGdzMUxlWm9INERFWVJjWklqTzZEZ0lKOVBOVUF2eVlYQmNxZndYRXNtQUYtZzYxaE9ESkZNT2loaHFMQmptbkZrX193Y3c4X1E5RHlEalZrRjY4elUwajhrNHU3MEtKVl9seDI2X0l2WDNobG9DT2RzSXdvTmVuSk5OUXlKS1ptWkhR?oc=5"
       }
     ],
     "geopolitics": [
@@ -594,16 +594,16 @@
         "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYzl2TUdGb25YcFE4ZEVyV0JvTGZxbThNTnkzenZ0T1REUlFGblQwOTgyRF9hN3NvM2Q0T3J2UTN6SzFqc2tYRThuQkJPNVBGRU1aQXkwa25UVVJOSkltWVFyTHpYVUdPUVFjZFZPVEJ4MW10bEQtRlVha3h6MlFLemJBU3RuZUtqM1hHejhJU3V6SkRnQUUwV2p0RmVuSkRqd21GRVd3LXFMbENqVjNGOFFWRGtvMXJwUWxPU1RWS2tvd3NwMXROUHUyZnZfMjE3cFI4bzJVMnFodk5kTnlodHktZVlMYXhQN1pfeXpSby0zcnFFU0HSAfsBQVVfeXFMTzJNWlFMVHRieHE1bDg2M01Ub2xlcFZoOFZ5OWpKaUxBaTRZRUk0QnNvdl9BSW9OZVlzRnlvMndmcW9FbHI3dDdfQ21uX19Dcll4c3FQUkVFS2Jrc1BxOFZFa2Nsb0hqbzJwYlY3ZjQ2TVNKLUNqcGJMbjhNbzJEOXVFQWxpM05DZGtjZzFFZVVuYkFrellOTjhfcUZjUXM1cGZCRkpZTkIxVmZIUVJpNDZSOEc0NGpCNUtyaWJFMXQyUmhxVWJSZS1MWDloOWtNdy11cUZGUFhIYmJPbWsyN1JDWHA2ampjUy1tR3luZEFVM09Rb2NUb25pMnc?oc=5"
       },
       {
-        "title": "Silver Plunges 5% as Fed\u2019s Hawkish 25 Bps Hike and 21-Month High Dollar Crush Industrial Demand Outlook",
-        "source": "HDFC Sky",
-        "published": "2026-12-12 07:40",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeG16d1cxZENOd21mTnc0YzN4MjNqYXBUeGdwcTlSMVJPVVdwMm8wdWVtanRVSWN3ZkFvUGIxaFYzWUdPZzV3T2hGNzlseEpXOUFDeDh4akF2YVVCUWZUYktpS0NaMl9uOGk3U282anZCRmtUREszVm10QVkyb2dWb3pyaWpzbFhLb3dnMEthT1RZNzg5Qk83bHpxM3dlcFNCc0FHTURvRGpvWURpVXEwMllBUEx1Q2FmSVcxUzZHaG1ZYUMzSWFROGV1OHRtUQ?oc=5"
-      },
-      {
         "title": "Silver-Alloyed Copper Indium Gallium Sulfide Top Cell Boosts Tandem Solar Efficiency to 23% - News and Statistics",
         "source": "IndexBox",
         "published": "2026-12-14 11:00",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLUY0NFBEeWxaVVhPYXZoNDhqc0dubThsSVoxRjNTUTFYMmwyUkd1eV8yMXlWdURCbE1NaGI2cjBqb2t5ZVZtODFMRnF0UEFuTHowd2dyaUM1QzBKNWxvX3BmcjNoVV92ZFQxTGhVNTVHc043OXUyOGRDY0RwX2tsZEZ5dEdxNnphZWlTclZqV01VX3Z1eFF1Qk52TXFIZU1GWjdv?oc=5"
+      },
+      {
+        "title": "Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels",
+        "source": "Livemint",
+        "published": "2026-12-12 10:45",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObGVkX0ZRMkp4MW9uNGx5dGVlZG9KY2d4QUVXSlFzZTBDOW9YNmFhZDRQNDFGZWxFdFM3djBuUVBfdXhJelBlUkNzTU5ZbXg4RnVyYmtTU2VXMDZBTzkzYTVIVFVkZEMySXJHay1IX3I5ckxnMXVKZTZjR3pweGdKSHE0dE9jYjk1aGFWTUdmeEZXbzJnaUF2LW82cFBaMU52LWVzamFIR21qNUIxQU1WbGI5R1F3Q0JRS2NPeVNZOFlzWDY4UG05bHk4WDhpZ0xjMFFFdHdYZTZoTnlaRDlLOXYwUHdJa3hiZHZvaE1ONDl5U1FHREtHMUdWVkk0QdIBgwJBVV95cUxQUVRVMnBkN0syUkhYVERadFFhWE1heHdkSzVFTFQyeHJXVG1lZndGYUhlby0wcVdpYnRnV3NfXzNYUEQtQkpfeTJfQlozNUUtUVlNOEtUem91LTF4czRsc1g3OUhWaWdkQ1I3SzRYZUNXNkhYV2NXWFBHNVNoN1NBdXByRGRjMnNZT3M5UEptWFY2X0dnMFFERllHbmpjdk95NEY0MlVOTlJ1LWlaOER3dzhVb1U4Sk1EQ3gzVFRKNDllSjFld1RKNXZadXloRGVxVnkzVnF4WHA3cDhjUGN2MW0xekxYcmUyUDFFSFQ3bVRpakdSTWZScGkzWXhFVmpBODVZ?oc=5"
       }
     ],
     "solar": [
@@ -614,16 +614,16 @@
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLUY0NFBEeWxaVVhPYXZoNDhqc0dubThsSVoxRjNTUTFYMmwyUkd1eV8yMXlWdURCbE1NaGI2cjBqb2t5ZVZtODFMRnF0UEFuTHowd2dyaUM1QzBKNWxvX3BmcjNoVV92ZFQxTGhVNTVHc043OXUyOGRDY0RwX2tsZEZ5dEdxNnphZWlTclZqV01VX3Z1eFF1Qk52TXFIZU1GWjdv?oc=5"
       },
       {
+        "title": "U.S. Solar Outlook Improves | What It Means for Silver Demand",
+        "source": "GoldSilver",
+        "published": "2026-12-15 17:12",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWZWV25QbXBDeTRvU2ZoemNLTngzZ3hoRl9OYnE1eGh1R0FGS0Y0eTVrZ2lFWUVqc3ROSjktaWNuNnVVbHJCMUhqX3JpLXFIOTJXOHNSRzcwM3JWNzVGWUlqX1dfVnBpVWZyVlBXQkt1TUZRV2U3aG5jTl84VFFaWUowdlU2bnFYR28zYVpfTEtYQ2tLR3UyODZuUkNFVnc?oc=5"
+      },
+      {
         "title": "Solar panel makers seek one-year extension for importing Chinese cells",
         "source": "Business Standard",
         "published": "2026-12-14 07:43",
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdzg3QmxIal9UVE81NEo1Rk5EYzZnV1VpWEE0NzB1UUNTZW1adkZuVVo1SjlHS2dzZEo2VXkyM2w5ZVR6M2JMdnJrTWZCbGMxc24xMFpKbVlLUXVMbld2U0podG9CclBTQzVPSHJzbFVJZXQyLVpIUnc5VE1GRVpZNFlWellqUmp3clo5Q2FyVGp2NndNWi1kM2VoV0FYSVp2aUx0S3QzdjU5dU1YQ2FSNHRzT1h2VnJKR2JRWVIzMGZERU44QzBYR2NMMXdsTGU4RjBScNIB2gFBVV95cUxQdVlUdHBXcDZmZlJCYjRSSUhBUFQxMG5HQU5GN19ycmJlN3pLMU9pRHE4SWhLNUVJS0JpemJyQ1pTQmRjLTFmRldYVl9mT3NPcnN5OVR6dlJzYUh5a0RqUzFVYzAyeFBkZm5DNU9WNVJERDlRMURDcExSTHVSdl84eFowS0o2bnpiQ3o3S09pcDRCUGxvY2J0V2NrblRGMDBhcDREa0ZBcDNWRFhyLUlvODFKXzRpaW1xd2djUHVfYXM5RUthQkJQcE01WHN4UEljYmdYc2FmNVVJdw?oc=5"
-      },
-      {
-        "title": "How Have Solar Panel Prices Changed in Mexico?",
-        "source": "Mexico Business News",
-        "published": "2026-12-10 17:52",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa250ekNUWTFISEROVzVRUW9QbjVTRV9acWtSdVNLeVU0RDJ3bzdDWFNaS1J5amNPLV9XRVAtY0ZHZE1WaW9TVlJrZldoS0dOUmo0MEJsMmdIZl9iNFVER3lRTGtSM2l4WEpjYS1seXJWbVlibURlUFlyMS04T09oM2JSdWVkX0ZsMnV5ajcwckN0ZDJf?oc=5"
       }
     ],
     "supply_mines": [
@@ -640,10 +640,10 @@
         "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYzl2TUdGb25YcFE4ZEVyV0JvTGZxbThNTnkzenZ0T1REUlFGblQwOTgyRF9hN3NvM2Q0T3J2UTN6SzFqc2tYRThuQkJPNVBGRU1aQXkwa25UVVJOSkltWVFyTHpYVUdPUVFjZFZPVEJ4MW10bEQtRlVha3h6MlFLemJBU3RuZUtqM1hHejhJU3V6SkRnQUUwV2p0RmVuSkRqd21GRVd3LXFMbENqVjNGOFFWRGtvMXJwUWxPU1RWS2tvd3NwMXROUHUyZnZfMjE3cFI4bzJVMnFodk5kTnlodHktZVlMYXhQN1pfeXpSby0zcnFFU0HSAfsBQVVfeXFMTzJNWlFMVHRieHE1bDg2M01Ub2xlcFZoOFZ5OWpKaUxBaTRZRUk0QnNvdl9BSW9OZVlzRnlvMndmcW9FbHI3dDdfQ21uX19Dcll4c3FQUkVFS2Jrc1BxOFZFa2Nsb0hqbzJwYlY3ZjQ2TVNKLUNqcGJMbjhNbzJEOXVFQWxpM05DZGtjZzFFZVVuYkFrellOTjhfcUZjUXM1cGZCRkpZTkIxVmZIUVJpNDZSOEc0NGpCNUtyaWJFMXQyUmhxVWJSZS1MWDloOWtNdy11cUZGUFhIYmJPbWsyN1JDWHA2ampjUy1tR3luZEFVM09Rb2NUb25pMnc?oc=5"
       },
       {
-        "title": "Silver Miner's Best New Hole at Mexico Mine Is Mostly Gold",
-        "source": "Streetwise Reports",
-        "published": "2026-12-09 11:14",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV2dBSDhtMGNhczRQOWYyelNBYWF0aXc3RUxRcTROSDFvYUhXNUJ3Z1RjTVRfSE1TWFFVWHNlNjJVNk5XWS1nTDVYcGI0Y1JtUzB1NFY4ZU1iMXM5VHM3VmdwTGRHOXpQenJ4T2duLUtQamNsWGV3bzdILVZZUkx5blNteVV5Z1JjMWpOZ3RtOWZZd0RzRHlETVRRVC1FSXBZSDVKSE1kNEN2UXAxOUtnSUdiSUF0YmlyWnJVVUNn?oc=5"
+        "title": "What Is the Silver Institute? World Silver Survey Guide",
+        "source": "GoldSilver",
+        "published": "2026-12-16 05:03",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZk9VR1BTbjFqVFBVNWdwSUdPeG9IcFdKTEdkSndLb1loM29WWGZ1TU9fQ1U2T1dFaHEtY3JGS2pZSm5UUjB3RjAwQWxhTTZSdkRiNXR4YjNBakN5UnVZREo2VklvOVI4c1dJNWdOdjI3d3NLZ0p0eS0wTlVEX0VVUw?oc=5"
       }
     ],
     "flows_market": [
